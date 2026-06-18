@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>조형주 홈페이지</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f7fb;
+    color:#222;
+}
+
+header{
+    background:#0b1f3a;
+    color:white;
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+}
+
+.logo h1{
+    margin:0;
+    font-size:24px;
+    color:white;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#4da6ff;
+}
+
+.hero{
+    padding:120px 60px;
+    text-align:center;
+    background:linear-gradient(135deg,#0b1f3a,#1f5f99);
+    color:white;
+}
+
+.hero h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.hero button{
+    padding:15px 30px;
+    border:none;
+    border-radius:8px;
+    background:white;
+    color:#0b1f3a;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:80px 60px;
+}
+
+section h2{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:40px;
+    color:#0b1f3a;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#1f5f99;
+    margin-top:0;
+}
+
+.card p{
+    line-height:1.7;
+}
+
+.contact{
+    text-align:center;
+    font-size:18px;
+    line-height:1.8;
+}
+
+footer{
+    background:#0b1f3a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    nav a{
+        margin:8px;
+    }
+
+    .hero h2{
+        font-size:34px;
+    }
+
+    section{
+        padding:60px 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="images/HYlogo.png" alt="한양대학교 ERICA 로고">
+        <h1>한양대학교 ERICA</h1>
+    </div>
+
+    <nav>
+        <a href="#about">소개</a>
+        <a href="#projects">프로젝트</a>
+        <a href="#skills">기술스택</a>
+        <a href="#contact">연락처</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>조형주 홈페이지</h2>
+    <p>기계공학특론 6주차 과제 홈페이지입니다.</p>
+    <button onclick="scrollToProjects()">프로젝트 보기</button>
+</div>
+
+<section id="about">
+    <h2>소개</h2>
+    <p>
+        안녕하세요. 한양대학교 ERICA 기계공학과에 재학 중인 조형주(2020074184)입니다.
+        본 홈페이지는 기계공학특론 6주차 과제의 일환으로 제작되었으며,
+        바이브 코딩을 활용한 홈페이지 제작 과정과 프로젝트 내용을 정리하기 위해 제작되었습니다.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>프로젝트</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>CATIA Modeling</h3>
+            <p>
+                CATIA를 활용하여 K9 자주포의 3차원 형상 모델링을 수행하였으며,
+                부품 단위 설계 및 조립(Assembly) 과정을 통해 기계 시스템의 구조적 특성을 분석하였습니다.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>다목적 국자 설계</h3>
+            <p>
+                기존 국자의 유체 이송 성능을 개선하기 위해 음식물과 국물을 동시에 효율적으로 담을 수 있는
+                새로운 형상을 설계하였으며, 사용 환경에 적합한 소재 선정 및 기계적 특성 평가를 수행하였습니다.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Hydrodynamic Bearing</h3>
+            <p>
+                Hydrodynamic Journal Bearing을 직접 설계·제작하고, 회전 속도 변화에 따른 하중 지지 능력과
+                압력 분포를 측정하였습니다. 또한 실험 결과를 이론 해석 및 정밀 계측 장비를 통한 측정값과
+                비교·분석하여 유체윤활 베어링의 성능을 평가하였습니다.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>주파수 음계 코드 설계</h3>
+            <p>
+                LabVIEW를 이용하여 입력 신호의 주파수를 실시간으로 분석하고, 해당 주파수에 대응하는 음계를
+                판별하는 신호처리 모듈을 개발하였습니다. FFT(Fast Fourier Transform) 기반 주파수 분석 기법을
+                적용하여 측정 정확도를 향상시켰습니다.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>헤어드라이어 진동 감쇠 연구</h3>
+            <p>
+                가속도 센서(Accelerometer), 오실로스코프 및 LabVIEW를 활용하여 헤어드라이어 회전익의 운전 조건에
+                따른 진동 특성을 분석하였습니다. 정상 상태 및 불평형 하중 조건에서의 주파수 응답과 공진 특성을
+                측정하고, 진동 및 소음 저감을 위한 구조적 개선 방안을 연구하였습니다.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>비상대피용 휴대용 손전등 개발</h3>
+            <p>
+                화재 현장에서 요구조자의 신속한 구조와 안전한 대피를 지원하기 위한 스마트 휴대용 손전등을
+                개발하였습니다. 아크릴 광학 구조를 이용하여 건물 대피도를 시각적으로 제공하고,
+                DW3000 기반 UWB(Ultra Wideband) 위치추적 시스템을 적용하여 요구조자의 위치 정보를
+                실시간으로 전송하도록 설계하였습니다. 또한 모바일 애플리케이션과 연동하여 구조자가 위치 정보를
+                직관적으로 확인할 수 있도록 구현하였습니다.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>자동차 와이퍼 링크 시스템 재설계</h3>
+            <p>
+                기존 자동차 와이퍼의 4절 링크(Four-Bar Linkage) 메커니즘을 분석하고, 와이퍼 작동 속도 및 운동
+                효율 향상을 목표로 새로운 링크 시스템을 설계하였습니다. 운동학적 해석(Kinematic Analysis)을 통해
+                링크 길이와 회전 특성을 최적화하여 성능 개선 가능성을 검토하였습니다.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills">
+    <h2>기술스택</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Engineering Tools</h3>
+            <p>
+                CATIA<br>
+                ANSYS Fluent<br>
+                ANSYS Structural<br>
+                MATLAB<br>
+                MATLAB Simulink<br>
+                LabVIEW
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>
+                VBA<br>
+                C<br>
+                Python
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Research Interests</h3>
+            <p>
+                Mechanical Materials<br>
+                Structural Design<br>
+                Material Characterization
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>연락처</h2>
+
+    <div class="contact">
+        Email : Jos614@naver.com<br>
+        Phone : 010-9288-5126
+    </div>
+</section>
+
+<footer>
+    © 2026 Hanyang University ERICA - Jo Hyeongju
+</footer>
+
+<script>
+function scrollToProjects(){
+    document.getElementById("projects").scrollIntoView({
+        behavior:"smooth"
+    });
+}
+</script>
+
+</body>
+</html>
